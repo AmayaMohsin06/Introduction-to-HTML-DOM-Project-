@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Introduction to HTML DOM</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+
+    <script>
+        var movies = ["Mean Girls", "Titanic", "Conjuring"];
+
+        document.getElementById("demo").innerHTML = movies.join("*");
+        document.getElementById("demo1").innerHTML = movies;
+
+        movies.pop();
+
+        document.getElementById("demo2").innerHTML = movies;
+    </script>
+</body>
+
+</html>
